@@ -1,12 +1,98 @@
 <!DOCTYPE html>
 <html lang="pl-PL">
 <head>
-<meta charset="utf-8">
-<meta name="author" content="Dmytro Zhdaniuk">
-<title>Formularz - Zhdaniuk</title>
+    <meta charset="utf-8">
+    <meta name="author" content="Dmytro Zhdaniuk">
+    <title>Ankieta - Zhdaniuk</title>
 </head>
-<body>
-<h1>Tutaj będzie formularz</h1>
-<p><a href="index.html">Wróć do strony głównej</a></p>
+<body bgcolor="#73787b" text="#222222">
+    <form>
+        <table border="1" cellpadding="8" cellspacing="0" width="820" align="center" bgcolor="#e7e7e7">
+            <caption><h1 align="center"><font face="Arial" size="5">ANKIETA SZKOLNA</font></h1></caption>
+            <tr>
+                <td>Imię<br><input type="text" name="imie"></td>
+                <td>Nazwisko<br><input type="text" name="nazwisko"></td>
+                <td>Data urodzenia<br><input type="date" name="urodziny"></td>
+            </tr>
+            <tr>
+                <td>
+                    I. Rozmiar koszulki<br>
+                    <input type="radio" name="rozmiar" value="S"> S<br>
+                    <input type="radio" name="rozmiar" value="M"> M<br>
+                    <input type="radio" name="rozmiar" value="L"> L<br>
+                    <input type="radio" name="rozmiar" value="XL"> XL
+                </td>
+                <td>
+                    II. Gra, która Cię interesuje<br>
+                    <input type="checkbox" name="gra" value="counter-strike"> Counter-Strike 2<br>
+                    <input type="checkbox" name="gra" value="minecraft"> Minecraft<br>
+                    <input type="checkbox" name="gra" value="dota"> Dota 2<br>
+                    <input type="checkbox" name="gra" value="dead-by-daylight"> Dead by Daylight<br>
+                    <input type="checkbox" name="gra" value="bota"> Bota 2<br>
+                    <input type="checkbox" name="gra" value="cpm"> CPM 2<br>
+                    <input type="checkbox" name="gra" value="peak"> PEAK
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    III. Co lubisz robić w wolnym czasie?<br>
+                    <input type="checkbox" name="czas" value="czytac"> Czytać<br>
+                    <input type="checkbox" name="czas" value="gotowac"> Gotować<br>
+                    <input type="checkbox" name="czas" value="spiewac"> Śpiewać<br>
+                    <input type="checkbox" name="czas" value="biegac"> Biegać<br>
+                    <input type="checkbox" name="czas" value="sztuka"> Sztuka muzyki
+                </td>
+                <td>
+                    IV. Masz doświadczenie?<br>
+                    <input type="checkbox" name="doswiadczenie" value="tak"> Tak<br>
+                    <input type="checkbox" name="doswiadczenie" value="nie"> Nie<br>
+                    <input type="checkbox" name="doswiadczenie" value="troche"> Trochę<br>
+                    <input type="checkbox" name="doswiadczenie" value="nie-wiem"> Nie wiem
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    V. Do której godziny możesz zostać?<br>
+                    <input type="checkbox" name="godzina" value="17"> Do 17:00<br>
+                    <input type="checkbox" name="godzina" value="18"> Do 18:00<br>
+                    <input type="checkbox" name="godzina" value="19"> Do 19:00
+                </td>
+                <td>
+                    VI. Masz dużo zadań domowych?<br>
+                    <input type="checkbox" name="zadania" value="tak"> Tak<br>
+                    <input type="checkbox" name="zadania" value="nie"> Nie<br>
+                    <input type="checkbox" name="zadania" value="czasami"> Czasami
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    VII. Które dni możesz uczestniczyć?<br>
+                    <input type="checkbox" name="dni" value="poniedzialek"> Poniedziałek<br>
+                    <input type="checkbox" name="dni" value="wtorek"> Wtorek<br>
+                    <input type="checkbox" name="dni" value="sroda"> Środa
+                </td>
+                <td>
+                    VIII. Twoje zainteresowania i preferencje<br>
+                    <textarea name="kontakt" rows="4" cols="30"></textarea><br>
+                    <input type="checkbox" name="informacje" value="tak"> Tak
+                    <input type="checkbox" name="informacje" value="nie"> Nie
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    IX. Co potrafisz i co chcesz robić?<br>
+                    <textarea name="komentarz" rows="4" cols="60"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <button type="submit">Wyślij</button>
+                    <button type="reset">Zresetuj</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <p><a class="back" href="index.html">Wróć do strony głównej</a></p>
 </body>
 </html>
